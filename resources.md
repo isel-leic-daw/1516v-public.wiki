@@ -3,5 +3,5 @@
   * [News](https://adeetc.thothapp.com/classes/DAW/1516v/LI61D/news) 
 Everything else will be available via the [course's GitHub repository](https://github.com/isel-leic-daw/1516v-public).
 
-* [Designing Evolvable Web APIs with ASP.NET](http://shop.oreilly.com/product/0636920026617.do)
+* Book: [Designing Evolvable Web APIs with ASP.NET](http://shop.oreilly.com/product/0636920026617.do)
   * Freely available at [http://chimera.labs.oreilly.com/books/1234000001708](http://chimera.labs.oreilly.com/books/1234000001708)
