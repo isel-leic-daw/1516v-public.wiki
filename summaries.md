@@ -27,7 +27,9 @@
       * The HTTP `Accept` header
     * Web API media type formatters
     * The [JSON media type formatter](https://msdn.microsoft.com/en-us/library/system.net.http.formatting.jsonmediatypeformatter(v=vs.118).aspx)
-  * Representation design  
+  * Representation design
+    * [Web Linking](https://tools.ietf.org/html/rfc5988)
+    * [HAL - Hypertext Application Language](http://stateless.co/hal_specification.html)
 
 * 2016/03/02
   * Creating a self-hosted ASP.NET Web API server
