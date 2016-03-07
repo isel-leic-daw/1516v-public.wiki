@@ -15,16 +15,19 @@
     * [HyprLinkr](https://github.com/ploeh/Hyprlinkr)
     * [DRUM - Direct Rout Uri Maker](https://github.com/pmhsfelix/drum)
   * HTTP response generation
-    * Options
+    * Controller options
       * A `HttpResponseMessage` instance - see [Chapter 10 - The HTTP Programming Model](http://chimera.labs.oreilly.com/books/1234000001708/ch10.html)
       * A [`IHttpActionResult`](https://msdn.microsoft.com/en-us/library/system.web.http.ihttpactionresult(v=vs.118).aspx) - see [http://www.asp.net/web-api/overview/getting-started-with-aspnet-web-api/action-results](http://www.asp.net/web-api/overview/getting-started-with-aspnet-web-api/action-results)
       * `void` - `204 No Content`
       * Any other type.
     * Content negotiation
       * The Web Architecture and formats
-      * The media-type concept and media type identifiers
+      * The media type concept and media type identifiers
+        * [IANA media type registry](http://www.iana.org/assignments/media-types/media-types.xhtml)
       * The HTTP `Accept` header
-    * Web API media type formatters 
+    * Web API media type formatters
+    * The [JSON media type formatter](https://msdn.microsoft.com/en-us/library/system.net.http.formatting.jsonmediatypeformatter(v=vs.118).aspx)
+  * Representation design  
 
 * 2016/03/02
   * Creating a self-hosted ASP.NET Web API server
