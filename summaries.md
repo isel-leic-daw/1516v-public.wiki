@@ -28,8 +28,11 @@
     * Web API media type formatters
     * The [JSON media type formatter](https://msdn.microsoft.com/en-us/library/system.net.http.formatting.jsonmediatypeformatter(v=vs.118).aspx)
   * Representation design
+    * Representation-first design
     * [Web Linking](https://tools.ietf.org/html/rfc5988)
     * [HAL - Hypertext Application Language](http://stateless.co/hal_specification.html)
+    * [Siren](https://github.com/kevinswiber/siren)
+    * [Collection+JSON](http://amundsen.com/media-types/collection/)
 
 * 2016/03/02
   * Creating a self-hosted ASP.NET Web API server
