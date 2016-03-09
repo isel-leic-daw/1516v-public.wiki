@@ -1,3 +1,17 @@
+* 2016/03/09
+  * Content negotiation
+    * The Web Architecture and formats
+    * The media type concept and media type identifiers
+      * [IANA media type registry](http://www.iana.org/assignments/media-types/media-types.xhtml)
+    * The HTTP `Accept` header
+  * Web API media type formatters
+    * The [JSON media type formatter](https://msdn.microsoft.com/en-us/library/system.net.http.formatting.jsonmediatypeformatter(v=vs.118).aspx)
+  * Representation design
+    * Representation-first design
+    * [Web Linking](https://tools.ietf.org/html/rfc5988)
+    * [HAL - Hypertext Application Language](http://stateless.co/hal_specification.html)
+    * [Siren](https://github.com/kevinswiber/siren)
+    * [Collection+JSON](http://amundsen.com/media-types/collection/)
 
 * 2016/03/07
   * Conventional routing: templates, defaults and constraints
@@ -20,20 +34,7 @@
       * A [`IHttpActionResult`](https://msdn.microsoft.com/en-us/library/system.web.http.ihttpactionresult(v=vs.118).aspx) - see [http://www.asp.net/web-api/overview/getting-started-with-aspnet-web-api/action-results](http://www.asp.net/web-api/overview/getting-started-with-aspnet-web-api/action-results)
       * `void` - `204 No Content`
       * Any other type.
-    * Content negotiation
-      * The Web Architecture and formats
-      * The media type concept and media type identifiers
-        * [IANA media type registry](http://www.iana.org/assignments/media-types/media-types.xhtml)
-      * The HTTP `Accept` header
-    * Web API media type formatters
-    * The [JSON media type formatter](https://msdn.microsoft.com/en-us/library/system.net.http.formatting.jsonmediatypeformatter(v=vs.118).aspx)
-  * Representation design
-    * Representation-first design
-    * [Web Linking](https://tools.ietf.org/html/rfc5988)
-    * [HAL - Hypertext Application Language](http://stateless.co/hal_specification.html)
-    * [Siren](https://github.com/kevinswiber/siren)
-    * [Collection+JSON](http://amundsen.com/media-types/collection/)
-
+    
 * 2016/03/02
   * Creating a self-hosted ASP.NET Web API server
     * [http://chimera.labs.oreilly.com/books/1234000001708/ch03.html](http://chimera.labs.oreilly.com/books/1234000001708/ch03.html)
