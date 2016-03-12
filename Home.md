@@ -5,3 +5,5 @@
 [Calendar](calendar)
 
 [Classes summaries](summaries)
+
+[Projects](projects)
