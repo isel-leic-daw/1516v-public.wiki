@@ -18,7 +18,7 @@ Create an issue management system accessible via an HTTP API.
 * Issue listing should support pagination.
 * Error information should use the format described in the [Problem Details for HTTP APIs](https://tools.ietf.org/html/draft-ietf-appsawg-http-problem-03) specification.
 
-* New requirements will be added on week 4 (between April 4 and April 9). 
+* New requirements will be added on week 5 (between April 4 and April 9). 
 
 ## Delivery
 
