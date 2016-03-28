@@ -2,25 +2,25 @@
 * 2016/03/30
   * Representation design
     * Error representation
-    * [Post: "How to fail in HTTP APIs"](https://pfelix.wordpress.com/2015/12/19/how-to-fail-in-http-apis/)
-    * [Problem details for HTTP APIs](https://tools.ietf.org/html/draft-ietf-appsawg-http-problem-03)
+      * [Post: "How to fail in HTTP APIs"](https://pfelix.wordpress.com/2015/12/19/how-to-fail-in-http-apis/)
+      * [Problem details for HTTP APIs](https://tools.ietf.org/html/draft-ietf-appsawg-http-problem-03)
     * Collection representation
-    * Search and item creation templates
-    * [Collection+JSON](http://amundsen.com/media-types/collection/)
-      * [Collection+JSON example](http://rwcbook12.herokuapp.com/task/)
+      * Search and item creation templates
+      * [Collection+JSON](http://amundsen.com/media-types/collection/)
+        * [Collection+JSON example](http://rwcbook12.herokuapp.com/task/)
 
 * 2016/03/28
   * Representation design
-    * Collection representation    
     * "Home" representation
-    * [Home document for HTTP APIs](https://tools.ietf.org/html/draft-nottingham-json-home-03)
-    * [GitHub API Home](https://api.github.com)
+      * [Home document for HTTP APIs](https://tools.ietf.org/html/draft-nottingham-json-home-03)
+      * [GitHub API Home](https://api.github.com)
   * URI Templates
     * [URI Template RFC](https://tools.ietf.org/html/rfc6570)
 
 * 2016/03/16
   * Representation design
     * Non-safe links
+    * HTML forms
     * [Siren](https://github.com/kevinswiber/siren)
 
 * 2016/03/14
