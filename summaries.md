@@ -4,6 +4,7 @@
     * Collection representation
     * Search and item creation templates
     * [Collection+JSON](http://amundsen.com/media-types/collection/)
+      * [Collection+JSON example](http://rwcbook12.herokuapp.com/task/)
     * Error representation
     * [Problem details for HTTP APIs](https://tools.ietf.org/html/draft-ietf-appsawg-http-problem-03)
     * "Home" representation
