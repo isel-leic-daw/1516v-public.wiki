@@ -1,3 +1,28 @@
+
+* 2016/03/28
+  * Representation design
+    * Collection representation
+    * Search and item creation templates
+    * [Collection+JSON](http://amundsen.com/media-types/collection/)
+    * Error representation
+    * [Problem details for HTTP APIs](https://tools.ietf.org/html/draft-ietf-appsawg-http-problem-03)
+    * "Home" representation
+    * [Home document for HTTP APIs](https://tools.ietf.org/html/draft-nottingham-json-home-03)
+    * [GitHub API Home](https://api.github.com)
+  * URI Templates
+    * [URI Template RFC](https://tools.ietf.org/html/rfc6570)
+
+* 2016/03/16
+  * Representation design
+    * Non-safe links
+    * [Siren](https://github.com/kevinswiber/siren)
+
+* 2016/03/14
+  * Representation design
+    * Representation-first design
+    * [Web Linking](https://tools.ietf.org/html/rfc5988)
+    * [HAL - Hypertext Application Language](http://stateless.co/hal_specification.html)
+  
 * 2016/03/09
   * Content negotiation
     * The Web Architecture and formats
@@ -6,12 +31,7 @@
     * The HTTP `Accept` header
   * Web API media type formatters
     * The [JSON media type formatter](https://msdn.microsoft.com/en-us/library/system.net.http.formatting.jsonmediatypeformatter(v=vs.118).aspx)
-  * Representation design
-    * Representation-first design
-    * [Web Linking](https://tools.ietf.org/html/rfc5988)
-    * [HAL - Hypertext Application Language](http://stateless.co/hal_specification.html)
-    * [Siren](https://github.com/kevinswiber/siren)
-    * [Collection+JSON](http://amundsen.com/media-types/collection/)
+  
 
 * 2016/03/07
   * Conventional routing: templates, defaults and constraints
