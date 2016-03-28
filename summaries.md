@@ -1,12 +1,16 @@
 
-* 2016/03/28
+* 2016/03/30
   * Representation design
+    * Error representation
+    * [Problem details for HTTP APIs](https://tools.ietf.org/html/draft-ietf-appsawg-http-problem-03)
     * Collection representation
     * Search and item creation templates
     * [Collection+JSON](http://amundsen.com/media-types/collection/)
       * [Collection+JSON example](http://rwcbook12.herokuapp.com/task/)
-    * Error representation
-    * [Problem details for HTTP APIs](https://tools.ietf.org/html/draft-ietf-appsawg-http-problem-03)
+
+* 2016/03/28
+  * Representation design
+    * Collection representation    
     * "Home" representation
     * [Home document for HTTP APIs](https://tools.ietf.org/html/draft-nottingham-json-home-03)
     * [GitHub API Home](https://api.github.com)
