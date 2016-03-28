@@ -3,6 +3,7 @@
   * Representation design
     * Error representation
     * [Problem details for HTTP APIs](https://tools.ietf.org/html/draft-ietf-appsawg-http-problem-03)
+    * [Post: "How to fail in HTTP APIs"](https://pfelix.wordpress.com/2015/12/19/how-to-fail-in-http-apis/)
     * Collection representation
     * Search and item creation templates
     * [Collection+JSON](http://amundsen.com/media-types/collection/)
