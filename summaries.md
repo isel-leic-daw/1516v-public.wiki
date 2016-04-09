@@ -1,4 +1,21 @@
 
+
+* 2016/04/06
+  * The ASP.NET Web API processing architecture
+    * [Chapter 4. Processing Architecture](http://chimera.labs.oreilly.com/books/1234000001708/ch04.html)
+
+* 2016/04/04
+  * ASP.NET Web API action returns and HTTP response messages
+    * `HttpResponseMessage`
+    * `ObjectContent`
+    * Output model classes
+    * `IHttpActionResult`
+    * void
+  * Testing controller actions
+  * ASP.NET parameter binding
+    * [Chapter 13. Formatters and Model Binding](http://chimera.labs.oreilly.com/books/1234000001708/ch13.html) 
+
+
 * 2016/03/30
   * Representation design
     * Error representation
