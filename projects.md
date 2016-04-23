@@ -1,3 +1,5 @@
+# Project requirements (release 1 and release 2)
+
 # Release 1
 
 ## Goals 
@@ -23,10 +25,44 @@ Create an issue management system accessible via an HTTP API.
 ### Additional requirements
 
 * The release 1 delivery must also include all the API documentation required to use it. Namely, it should be possible to create an API client just by using this documentation or the external documents referenced by it. However, the documentation should not hinder the API evolution.
- 
- 
- 
 
 ## Delivery
 
-* The release 1 must be delivery until April 23 (end of week 7), via the creation of a 0.1.0 tag on the GitHub repository. 
+* The release 1 must be delivery until April 23 (end of week 7), via the creation of a 0.1.0 tag on the GitHub repository.
+
+# Release 2
+
+## Goals
+
+Create a issue management user interface, running on the browser and using exclusively the HTTP API developed for release 1 (except for loading of static content such as HTML, javascript and images).
+If required, that HTTP API can be changed to cater for the release 2 requirements
+
+## Requirements
+
+* The start screen should show the project list.
+  * From each project, it should be possible to see the project's issues.
+  * It should be possible to add a project to the list.
+  * It should be possible to filter the projects in the list, given a string: only the projects whose name contains this string will appear.
+
+* On a project's issue list.
+  * From each issue, it should be possible to see the issue's details.
+  * It should be possible to add a new issue to the list.
+  * It should be possible to filter the issues in the list, given a string: only the issues whose name contains this string will appear.
+  * It should be possible to filter out the issues by state (`open` or `closed`).
+  * It should be possible to sort the issues by ascending title or descending state change date.
+  * The issue listing should support pagination.
+  * It should be possible to list the project's tags.
+  * It should be possible to add a tag to the project.
+
+* On an issue detail.
+  * It should be possible to see the comments list.
+  * It should be possible to add a comment.
+  * It should be possible to see the tag set.
+  * It should be possible to add a project tag to the tag set.
+  * It should be possible to remove a tag from the issue's tag set.
+
+* New requirements will be added on week 10 (between May 9 and May 14).
+
+## Delivery
+
+* The release 2 must be delivery until May 21 (end of week 11), via the creation of a 0.2.0 tag on the GitHub repository.  
