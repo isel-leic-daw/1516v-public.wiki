@@ -1,4 +1,4 @@
-# Project requirements (release 1 and release 2)
+# Project requirements 
 
 # Release 1
 
