@@ -2,8 +2,8 @@
 * 14/3 - Project 1 requirements
 * 23/4 - Project 1 delivery
 * 25/4 - Project 2 requirements
-* 21/5 - Project 2 delivery
-* 23/5 - Project 3 requirements
+* 28/5 - Project 2 delivery
+* 30/5 - Project 3 requirements
 * 18/6 - Project 3 delivery
 
 ## Weeks ##
@@ -33,12 +33,12 @@
 * W10 - 9/5
 
 * W11 - 16/5
-  * Project 2 delivery
 
 * W12 - 23/5
-  * Project 3 requirements
-
+  * Project 2 delivery
+ 
 * W13 - 30/5
+ * Project 3 requirements
 
 * W14 - 6/6 
 
