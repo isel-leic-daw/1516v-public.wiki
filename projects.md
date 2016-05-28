@@ -65,4 +65,26 @@ If required, that HTTP API can be changed to cater for the release 2 requirement
 
 ## Delivery
 
-* The release 2 must be delivery until May 21 (end of week 11), via the creation of a 0.2.0 tag on the GitHub repository.  
+* The release 2 must be delivery until May 21 (end of week 11), via the creation of a 0.2.0 tag on the GitHub repository.
+
+# Release 3
+
+## Goals
+
+* Host the application on a PaaS (Platform as a Service) provider.
+* Optionally, add access control to the developed system.
+
+## Requirements
+
+* Host the Web API on the [AppHarbor](https://appharbor.com) PaaS provider. This provider also supports hosted [SQL Server databases](https://appharbor.com/addons/sqlserver) and [MongoDB databases](https://appharbor.com/addons/mlab).
+
+* Optionally, add access control to the Web API
+  * All state changing requests must be authenticated.
+  * A project, issue and comment must be associated to the identity of its creator.
+  * The closing of an issue must also be associated to the identity of the requestor.   
+  * Use [IdentityServer3](https://github.com/IdentityServer/IdentityServer3) to manage access tokens and delegated authentication.
+  * Use the Google Identity Provider to authenticate the users. 
+ 
+## Delivery
+
+* The release 3 must be delivery until July 2 (two extra weeks after the end of week 15), via the creation of a 1.0.0 tag on the GitHub repository.  
