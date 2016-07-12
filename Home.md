@@ -7,3 +7,5 @@
 [Classes summaries](summaries)
 
 [Projects](projects)
+
+[Project evaluation calendar](project-eval-calendar)
