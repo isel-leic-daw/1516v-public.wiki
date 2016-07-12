@@ -19,7 +19,7 @@
 ## Saturday, 23 July
 
 * 9:30-11:00 - free, edit with group number
-* 11:00-12:30 - free, edit with group number
+* 11:00-12:30 - Group 1
 * 12:30-14:00 - free, edit with group number
 * 15:30-17:00 - free, edit with group number
 * 17:00-18:30 - free, edit with group number
