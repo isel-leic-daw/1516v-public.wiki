@@ -9,7 +9,7 @@
 ## Wednesday, 20 July
 
 * 9:30-11:00  - Group Number 4
-* 11:00-12:30 - free, edit with group number
+* 11:00-12:30 - Group Number 12
 * 14:00-15:30 - free, edit with group number
 * 15:30-17:00 - free, edit with group number
 * 17:00-18:30 - free, edit with group number
