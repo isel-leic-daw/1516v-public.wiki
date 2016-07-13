@@ -13,7 +13,7 @@
 * 14:00-15:30 - Group Number 14
 * 15:30-17:00 - Group Number 15
 * 17:00-18:30 - free, edit with group number
-* 19:00-20:30 - free, edit with group number
+* 19:00-20:30 - Group Number 10
 * 20:30-22:00 - free, edit with group number
 
 ## Saturday, 23 July
