@@ -12,7 +12,7 @@
 * 11:00-12:30 - Group Number 12
 * 14:00-15:30 - Group Number 14
 * 15:30-17:00 - Group Number 5
-* 17:00-18:30 - free, edit with group number
+* 17:00-18:30 - Group 8
 * 19:00-20:30 - Group 10
 * 20:30-22:00 - free, edit with group number
 
