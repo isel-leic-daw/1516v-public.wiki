@@ -24,3 +24,6 @@
 * 15:30-17:00 - Group 7
 * 17:00-18:30 - free, edit with group number
 
+## Monday, 25 July
+
+* 18:30-20:00 - free, edit with group number
