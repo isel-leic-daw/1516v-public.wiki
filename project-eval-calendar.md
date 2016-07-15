@@ -22,7 +22,7 @@
 * 11:00-12:30 - Group 1
 * 12:30-14:00 - Group 2
 * 15:30-17:00 - Group 7
-* 17:00-18:30 - free, edit with group number
+* 17:00-18:30 - Group 6
 
 ## Monday, 25 July
 
