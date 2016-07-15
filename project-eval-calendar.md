@@ -18,7 +18,7 @@
 
 ## Saturday, 23 July
 
-* 9:30-11:00 - free, edit with group number
+* 9:30-11:00 - Group 3
 * 11:00-12:30 - Group 1
 * 12:30-14:00 - Group 2
 * 15:30-17:00 - Group 7
