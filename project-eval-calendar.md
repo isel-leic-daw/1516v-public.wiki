@@ -2,9 +2,9 @@
 
 ## Tuesday, 19 July
 
-* 18:30-20:00 - free, edit with group number
-* 20:00-21:30 - free, edit with group number
-* 21:30-23:00 - free, edit with group number
+* 18:30-20:00 - unavailable
+* 20:00-21:30 - unavailable
+* 21:30-23:00 - unavailable
 
 ## Wednesday, 20 July
 
